@@ -1,56 +1,49 @@
-# Hi there, I'm Venkataramana 👋
+# Chillale Venkataramana
 
-## 🎓 About Me
-Student and aspiring Python Developer specializing in Machine Learning, AI, and Backend Development. Passionate about building data-driven solutions and intelligent automation systems that solve real-world problems.
+**B.Tech Computer Science and Engineering** student at VIT-AP (Amaravati) · Batch 2023–2027
 
-🔭 Currently building projects with **FastAPI**, **SQLAlchemy**, and **Scikit-Learn**  
-🌱 Learning **Advanced ML Techniques**, **Model Deployment**, and **Database Optimization**  
-💡 Interested in **Backend Development**, **Data Science**, and **AI Applications**
+I build Python applications across backend APIs, machine learning, and LLM-based systems. My current focus is multi-agent AI applications and retrieval-augmented generation (RAG).
 
 ---
 
-## 🛠️ Tech Stack
+## Skills
 
-**Languages & Frameworks**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, SQL |
+| Backend & APIs | FastAPI, REST API design, SQLAlchemy |
+| AI & LLM applications | OpenAI Agents SDK, LangChain, LangGraph, LiteLLM, Gemini and Groq APIs, RAG, Pydantic |
+| Machine learning & data | scikit-learn, pandas, NumPy, Matplotlib |
+| Apps & dashboards | Streamlit |
+| Document processing | PyMuPDF |
+| Tooling | Git, Docker, pytest, Jupyter, Linux |
 
-**Data Science & ML**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
+## Featured projects
 
-**Tools & Platforms**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+**[Research Paper Explainer](https://github.com/Venkataramana2005/research_paper_explainer)**
+A Streamlit app in which specialised LLM agents analyse a research paper PDF and answer questions about it. It supports Gemini and Groq models, per-session data isolation, a key-check tool, and Docker. Built with the OpenAI Agents SDK, LiteLLM, PyMuPDF and pytest.
 
----
+**[Telecom Churn Dashboard](https://github.com/Venkataramana2005/telecom-churn-dashboard)**
+A dashboard for analysing telecom customer churn.
 
-## 🚀 Featured Projects
+**[Car Price Prediction](https://github.com/Venkataramana2005/car_price_prediction)**
+Machine learning models that predict car prices.
 
-<!-- Add your top 3-4 projects here when you have them -->
-Coming soon! Currently working on exciting projects involving:
-- 🤖 Machine Learning model implementations
-- 🔌 REST API development with FastAPI
-- 📊 Data analysis and visualization dashboards
+**[Used Car Price Prediction](https://github.com/Venkataramana2005/used_car_price_prediction)**
+Machine learning models that predict used car prices.
 
----
+**[Hybrid RAG](https://github.com/Venkataramana2005/rag)**
+A retrieval-augmented generation app that combines keyword and vector search with reranking.
 
-## 📫 Let's Connect
+**[React Agent](https://github.com/Venkataramana2005/react-agent)**
+An agent that reasons and acts in steps.
+
+## Currently
+
+- Building multi-agent LLM applications with guardrails, tool use, and per-request model configuration
+- Improving model deployment and containerisation with Docker
+- Strengthening SQL and database skills alongside backend development
+
+## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-Venkataramana2005-181717?style=flat-square&logo=github)](https://github.com/Venkataramana2005)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/yourprofile)
-<!-- Add your LinkedIn, email, or portfolio when available -->
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Venkataramana2005&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views"/>
-</div>
-
-<div align="center">
-  ⭐️ From <a href="https://github.com/Venkataramana2005">Venkataramana2005</a>
-</div>
