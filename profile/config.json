@@ -1,0 +1,54 @@
+{
+  "username": "Venkataramana2005",
+  "shortName": "Venkat",
+  "role": "Python developer · AI, ML and backend",
+  "location": "Amaravati, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    { "message": "TODO: what you're building now (edit profile/config.json)", "when": "now" },
+    { "message": "TODO: what you're learning this week", "when": "this week" },
+    { "message": "TODO: something you shipped last month", "when": "last month" },
+    { "message": "TODO: when you started", "when": "2024" }
+  ],
+  "stack": [
+    "python", "fastapi", "sqlalchemy", "pandas", "numpy", "scikitlearn",
+    "matplotlib", "streamlit", "langchain", "docker", "git", "jupyter",
+    "pytest", "linux", "openai", "pydantic"
+  ],
+  "projects": [
+    {
+      "name": "research_paper_explainer",
+      "url": "https://github.com/Venkataramana2005/research_paper_explainer",
+      "description": "Multi-agent app that explains research paper PDFs. Gemini and Groq, Streamlit, Docker.",
+      "language": "Python",
+      "tags": ["AI agents", "Streamlit", "Docker"]
+    },
+    {
+      "name": "telecom-churn-dashboard",
+      "url": "https://github.com/Venkataramana2005/telecom-churn-dashboard",
+      "description": "TODO: one sentence about this project (edit config.json).",
+      "language": "Python",
+      "tags": ["Dashboard", "ML"]
+    },
+    {
+      "name": "car_price_prediction",
+      "url": "https://github.com/Venkataramana2005/car_price_prediction",
+      "description": "TODO: one sentence about this project (edit config.json).",
+      "language": "Python",
+      "tags": ["ML", "Regression"]
+    },
+    {
+      "name": "react-agent",
+      "url": "https://github.com/Venkataramana2005/react-agent",
+      "description": "TODO: one sentence about this project (edit config.json).",
+      "language": "",
+      "tags": ["Agents"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/Venkataramana2005",
+    "instagram": "",
+    "linkedin": "",
+    "email": ""
+  }
+}

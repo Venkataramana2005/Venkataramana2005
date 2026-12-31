@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90" role="img" aria-label="Projects">
+<title>Projects</title>
+<style>@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAVoABAAAAAACogAAAUNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVF4AaBEICohMhxsLJgABNgIkA0gEIAWEPgcgDAcblQijooxNssj+IsGmojY7+CJEoC0VQlRGHLGJOFecUAuHfN7j/73UFxyL8iSI+LnP2U3y4e0BorsrsAaFpKsqXK7lY9tK1IiSKEmBFEmE/N9a+gPERxzivZm53QOmwOYoJRCO2ZaFqrBVfbEFcuTKA/2tXocndnvjTRielGV5GjYJtEJrS8vyW2pT9XodJBzMrYpoG5GuGhLeMmk7RCcVSZAg4g1PkIhESrCoLyZZNH32zJE30XUfhc0wOTQCCgCACggl/OAhs3KEY0ShYkKA02BSXa81u6GVD0gDAAKcIUT9yc6cY2t1H7qBjE4Th/ZvphqjUA42tQutmMDV04KOZCimywf8eE3dtCn66BoAlqwsGyxEiwAUeZmzWHNxB8B1WlSTv/8jRIcQRQvUfd4cNNfnoOWedDmcggoNoEP9mctX64C/M6G6e+/QZVgzj9CoBC50b2WNfJkG/QE6B8kKAOSPHdyjHJb2eo1WAEr0agAt7DKKdh2ohnQlSCkgrPJO6cf0RPoA0je9m97hfrgzjg6BHCEhpRhAGQA63AIZAOQ7xxvAskooBQyoPaa7RQT3r16Yb6ouqnOuqLisqKaoarC8wAIbi2PCKHJOPRt7IiOJc1tHk0Rk5MmTg0kr3aHEjUYQxi7VbiA0ABOsNeizVWK+E9cfRqsMbMsHq0FPxVCAyr/fTKy/QBVaQvOyCtVYKWxhkvHDyBUaHr3fFTPIdAsjNnkrA8N6hHHfYuxoIr1uJYseMgB7Be72KN0K033UZAfumo3dz1ydsSpJ1MLsLVvdwYvOjV4mvDC8Mo6RCay1TAzDaWjGttGrfuCateYVwssbnsP+oFNLKzGCV+LtWehLijOXNrX6bUqr27wEs0lyfjmKr5PliP0aSKySqfcFBWhtbZMh1A2K0WyuoXV+sN5XyUBH6b3oo1hqz0U7DNTgYN3ph8GPwUL/oNqhF1rW1Ax1nUpk19axBl1H5SCP44tLUfWEWooYIay/4ghKeJcxpreXfqeDrXTVLiZCjBhqGzN4qglWOt9fnMYPF4D7jesCRZPtd5+hlsSxUgaOzemEYmb21wUDap6X88IJciQ2vxTFl8lSRA8RXSaCr+ClaBm2bWKMLqMqtrlBDFRPQOiNpNs69bQruRt7pFaE7PNrGtc9ksf/rSOpUTO2vooNVP88wIr8haFJFDAHzb7sboQbHMMUvbGOGBSFcWt4PaZgGCtkyxsC/tfE0GHvsuq1xog9KrLFDPeDgf9S0eKnLt6554YOf5fdpDfHvUnI66wmRnPOHWd3gh050qjnXdeX9m51NDY5W1udTY0O6nOaQUZpNrLa/jHRdAErgTZevhWGpXLjMgK09S+X/ApiPfO+5Rq8D4AXj47dbo/+/MHnX7PTft3e8BdkKADB10XpesL7N9UD6mTpsngNBH162BYPPt0CDGdx6KvLBMBbBJS5JOe0DI/jeRSYUR5J88BlP0exaHAkVkXuiT3zXBb7BmTFgTpmUUYfnppAgSrcpwG6uJgC7iOX0A6WYe1J2GdQlbCrIMUnoyAnr8ooo4ooSyjYV2HB2sdScsrIqdmVUOaVUVZROPsqjgUqC+bN45Mc1wynGmOwNhkRm9xrZ81zrNRgHTihfEeQNTxXRjncK3qmBZln2ZWxijJSuLOwmqo8VhkUktDEjNkHKjbMmpVTOM2tSVJJvXu7WQ6dzt43JdUgcy3dWQCI7PNRuvt44wQAAA==) format('woff2');}@font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAVcABAAAAAACngAAAUAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVEwAaBEICohIhwULJgABNgIkA0gEIAWERgcgDAcbdQijopSxEZD91UE2hugb9SFSIEIIpJUuRhdmO8pgcbA3945OizjVWJ/05b/HLT7F8x/70c59X1ZUkUjcjCe8khgSpW/LqIUsXgmFZj+fm74Eav8XqgI1x2wGVEwyCJoGfGLp5uE005OYHu7qN9HrePjnXr2ZxyMQDIYnfswaFAsuTdey2rRWW7Ke4hfosv0gtknsLeOSkcoe/Kel0Y9gISRMXE5/NuwDWxu8izKOxhoazWVtKgrDBBbIXBRlY3pimebcMHZ5kTsLRgGlEyVa8ZYDBsWwETFmQgTDVhUiWme7hiBRC/8DBMPOMCMrlksXt8MsiJH2lU4p9M+UdsjM4p6NgcSOikkVngKSerVfdNrsrXquo06rD1yCwzOlyNRAMUQXj794sQHgtU3h3J9/T2l+c3oTcffzBVWuFJviRAwqzCKxi9zccYUJ3F1SDDEhZgk1ojKTAEFBivWc6oN6BYUGswSCWULXgEmpBNjUh+bB8AtHZEg2bswnuCLe4ynu+H8b13G1GdOwtz+dQZEIE2AaYJfLSgJyl7SsXisWZY/oIHeUWOFh4fTqoqTiHHE+QuKUdHGuOLshIxnH4Vg8A46nCJECHHvEwkWIOs7nBLHwX5TsNIyOTcRvAO7g2JLgpwzzQEYmQC0eCRYiAtVxjLSUU2WzsvaBZwDJbYmjwDxZwzqKVUCQIiIxDBPjymMhIQcSISXspBhDP604xskYjsOAq2ej2MRAPokaNGwS6nEDdKkJFenJYcnF+KDgBCcWTDMSl69LsWW2Qw0hvmaIejiewZLkRIsNAM6HSK5g8PJGLDiOKXC9O/1nsp3RGu1Wi4n2atujuTuiqu9K1TdVFBpzqfRzZt6in/WlwnprPOTkulpWptinjCn3K2Rs7TpyMuds8P8Ve2BuL2ULDFp7uyz3iwQfWvd6tbvwvqW3K8cra1PyyjaZbFTFq0ahPqdaN7eMX2ZLsb+l2RF7R9tglWG1ttbkXSNqWT2UYS3WT2k06/RZnwlJ8LHlVEBy/WwQ+q+FdyuG5bF34QnSviLkAE7TV9fQp751OdBQXVxafDIAdThUujnzdjOSIl9LK42Iy3YAtJVRZIZvV9MKeUS9XRWFrmvzG2kdtAXm9i6tn+lX6mbvtGfN1idrGpMLx2CmMuqW9I4bH9MzTs9T1ZskardM3q4eg2xNV6laJOvyflXWNz6RFHHHLUnTyaPtHd3OIbpyar5fYF1Xca6sso4tLswfbkmiRFNdnX3MmAdcvWOj3al7A3sPrz/8JPAkVaXcF2ijbmf/4dbWw30nWZXFw1pOlSIkacVI3BaXQVWakkcZiCSfjyFQ1fbhfV/VbOLod2LT/IKvL/eHwP7p8+eXKSR12fyiVyD8SdbqVxD+mDZCD05n+yYEsFu4RbgLHQALTC3NwBnQAtZ9E+CLYNpOg+7rpzisURhxrJH8EJ5HxIhVXxll3AdG48ghRus0ltFZNkTvnVQrEEatM3qD5hkTRg3/YpMQrvCZR2G1C6Mw3GzMfBh2o2huTi5hHWhhZkEUN1ZINx+WT4MBNKcIBiVoBC0oxM2HJaXQSEFO3t0i5URISzt0l1EHM+Pk5YnaJyy28PFbJbhF+VINMssnNZQB6TqW7OsT9MIeNFtX3zIRGHbxCTYyVA85K8wvxKBJEyd3ZXrEco1sx9+oaYJmm7YbqCGgS/Z/TgFE6uPEwaPwAgAAAA==) format('woff2');}
+.jb{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
+.b{transform-box:fill-box;transform-origin:center}
+.flip{transform-box:fill-box;transform-origin:center}
+.drop{transform-box:fill-box;transform-origin:bottom center}
+@media (prefers-reduced-motion: no-preference){
+.b{animation:build 12s ease-in-out infinite both}
+.flip{animation:flip 12s ease-in-out infinite both}
+.drop{animation:drop 12s ease-in-out infinite both}
+.grow{animation:grow 12s ease-in-out infinite both}
+.sweep{animation:sweep 12s ease-in-out infinite both}
+.draw{animation:draw 12s linear infinite both}
+}
+@keyframes build{0%{opacity:0;transform:scale(.4)}8%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}86%{opacity:0;transform:scale(.4)}100%{opacity:0;transform:scale(.4)}}
+@keyframes flip{0%{opacity:0;transform:rotateX(90deg)}10%{opacity:1;transform:rotateX(0)}78%{opacity:1;transform:rotateX(0)}86%{opacity:0;transform:rotateX(-90deg)}100%{opacity:0;transform:rotateX(-90deg)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-26px)}10%{opacity:1;transform:translateY(0)}78%{opacity:1;transform:translateY(0)}86%{opacity:0;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes grow{0%{transform:scaleY(0)}12%{transform:scaleY(1)}78%{transform:scaleY(1)}86%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@keyframes sweep{0%{transform:translateX(-520px)}55%{transform:translateX(900px)}100%{transform:translateX(900px)}}
+
+@media (prefers-reduced-motion: reduce){
+.b,.flip,.drop,.grow,.sweep,.draw{animation:none !important}
+}</style>
+
+<rect x="0" y="0" width="1280" height="90" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+<text x="36" y="54" font-size="20" font-weight="700" fill="#1E0B0C" text-anchor="start" class="jb">Projects</text>
+<text x="170" y="54" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="start" class="jb">selected repositories</text>
+</svg>

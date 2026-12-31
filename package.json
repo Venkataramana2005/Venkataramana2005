@@ -1,0 +1,32 @@
+{
+  "name": "venkataramana2005-profile",
+  "version": "1.0.0",
+  "description": "**B.Tech Computer Science and Engineering** student at VIT-AP (Amaravati) · Batch 2023–2027",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Venkataramana2005/Venkataramana2005.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Venkataramana2005/Venkataramana2005/issues"
+  },
+  "homepage": "https://github.com/Venkataramana2005/Venkataramana2005#readme",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.2",
+    "sharp": "0.34.5",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  }
+}
