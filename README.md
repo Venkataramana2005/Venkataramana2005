@@ -1,149 +1,200 @@
+# Venkataramana | AI/ML Engineer
 
-<div align="center"><img src="assets/profile-banner.png" alt="Venkataramana — AI/ML Engineer" width="100%"/>
-AI/ML Engineer · GenAI Developer · Python Backend Engineer
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Venkataramana AI ML Engineer Banner"/>
+</p>
 
-Building intelligent systems. Solving real-world problems. 🚀
-<a href="https://github.com/Venkataramana2005"> <img src="https://img.shields.io/badge/GitHub-Venkataramana2005-181717?style=for-the-badge&logo=github" alt="GitHub"/> </a> <a href="YOUR_LINKEDIN_URL"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/> </a></div>
-👨‍💻 About Me
+<h3 align="center">
+  Building Intelligent Systems. Solving Real-World Problems. 🚀
+</h3>
 
-I'm Venkataramana, an engineering student focused on Machine Learning, Generative AI, and Backend Engineering. I enjoy turning ideas into practical applications, building reliable APIs, and developing AI systems that can be evaluated and maintained.
+<p align="center">
+  <a href="https://github.com/Venkataramana2005">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-    🤖 Building machine learning and LLM-powered applications.
-    🔎 Exploring hybrid RAG, retrieval evaluation, and agentic workflows.
-    ⚡ Developing REST APIs and backend services with FastAPI.
-    🧪 Working on model evaluation, experimentation, and testing.
-    🐳 Learning and applying production engineering practices with Docker and CI/CD.
+---
 
-    My engineering philosophy: build systems that are not just intelligent, but also reliable, scalable, and useful.
+## 👨‍💻 About Me
 
-⚡ Technical Arsenal
-<table> <tr> <td width="50%" valign="top">
-🐍 Programming & Data
+I'm **Venkataramana**, an aspiring AI/ML Engineer passionate about building intelligent applications and scalable backend systems.
 
-    Python
-    SQL
-    NumPy
-    Pandas
+I work at the intersection of Machine Learning, Generative AI, and Backend Engineering, focusing on transforming ideas into practical, production-oriented applications.
 
-🧠 Machine Learning
+- 🤖 Building intelligent applications using ML and LLMs.
+- 🧠 Exploring RAG architectures and Agentic AI systems.
+- ⚡ Developing scalable REST APIs using FastAPI.
+- 📊 Interested in model optimization, evaluation, and deployment.
+- 🔬 Exploring reliable and maintainable AI engineering practices.
 
-    Scikit-learn
-    XGBoost
-    CatBoost
-    SHAP
-    Model evaluation
-    Feature engineering
+**Engineering Philosophy:** Build systems that are not just intelligent, but also reliable, scalable, and useful.
 
-</td> <td width="50%" valign="top">
-✨ Generative AI & Agentic Systems
+---
 
-    LLMs
-    LangChain
-    LangGraph
-    RAG
-    BM25
-    FAISS
-    Cross-Encoder Reranking
-    RAGAS
-    MCP
+## ⚡ Technical Arsenal
 
-🔧 Backend & Databases
+### Programming & Data Science
 
-    FastAPI
-    SQLAlchemy
-    Alembic
-    Pydantic
-    MySQL
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 
-</td> </tr> <tr> <td colspan="2">
-🚀 MLOps & Engineering
+### Machine Learning & AI
 
-MLflow · Docker · Git · GitHub · Pytest · REST API Testing · CI/CD
-</td> </tr> </table>
-🚀 Featured Engineering Projects
-<table> <tr> <td width="50%" valign="top">
-📚 Hybrid RAG Document Assistant
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Model_Explainability-blue?style=for-the-badge)
 
-An intelligent document question-answering application with hybrid retrieval and evaluation.
+### Generative AI & Agentic Systems
 
-Highlights
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
+![RAGAS](https://img.shields.io/badge/RAGAS-E67E22?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-444444?style=for-the-badge)
 
-    Dense + BM25 retrieval
-    Reciprocal Rank Fusion
-    Cross-Encoder reranking
-    RAGAS evaluation
-    PDF, DOCX, and text document support
+### Backend & Database Engineering
 
-Reported evaluation: Faithfulness 0.956
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
 
-Stack: Python · LangChain · FAISS · BM25 · RAGAS · Streamlit
+### MLOps & Engineering Tools
 
-Explore my repositories
-</td> <td width="50%" valign="top">
-🚗 Used Car Price Prediction API
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
 
-A machine-learning REST API that predicts used-car prices.
+---
 
-Highlights
+## 🚀 Featured Engineering Projects
 
-    Preprocessing pipelines
-    Feature engineering
-    Random Forest and XGBoost
-    FastAPI prediction endpoint
+### 1. Hybrid RAG Document Assistant
 
-Reported performance: R² score approximately 0.94
+An intelligent document question-answering system with advanced retrieval and evaluation.
 
-Stack: Python · Scikit-learn · XGBoost · FastAPI
+**Engineering Highlights**
+- Dense retrieval + BM25 retrieval.
+- Reciprocal Rank Fusion.
+- Cross-Encoder Reranking.
+- RAGAS-based evaluation.
+- PDF, DOCX and text document processing.
 
-View repository
-</td> </tr> <tr> <td width="50%" valign="top">
-📄 Research Paper Explainer
+**Evaluation Result**
 
-An AI-assisted workflow for parsing research papers and extracting structured insights.
+`Faithfulness: 0.956`
 
-Highlights
+**Tech:** Python · LangChain · RAG · FAISS · BM25 · RAGAS · Streamlit
 
-    Research paper parsing
-    Section extraction
-    Structured outputs
-    Paper analysis workflow
+[View Repository](YOUR_RAG_REPOSITORY_URL)
 
-Stack: Python · Pydantic · LLM workflows
+---
 
-Explore my repositories
-</td> <td width="50%" valign="top">
-📈 ML Experimentation with MLflow
+### 2. Used Car Price Prediction API
 
-A practice project focused on comparing machine-learning models and tracking experiments.
+Machine learning-powered REST API for predicting used car prices.
 
-Highlights
+**Engineering Highlights**
+- Leakage-safe preprocessing pipelines.
+- Feature engineering.
+- Random Forest and XGBoost.
+- FastAPI prediction endpoint.
+- Model serialization and inference.
 
-    Model comparison
-    Preprocessing pipelines
-    Experiment tracking
-    Evaluation and model logging
+**Model Performance**
 
-Stack: Python · Scikit-learn · MLflow
+`R² Score: ~0.94`
 
-Explore my repositories
-</td> </tr> </table>
-📊 GitHub Overview
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Venkataramana2005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkataramana2005&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/><img width="70%" src="https://streak-stats.demolab.com?user=Venkataramana2005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/></div>
-🎯 Current Focus
+**Tech:** Python · Scikit-Learn · XGBoost · FastAPI
 
-    Advanced Machine Learning Engineering
-    Agentic AI and multi-agent workflows
-    Production-oriented RAG systems
-    Model evaluation and experimentation
-    Scalable backend APIs
-    MLOps, testing, and deployment
+[View Repository](https://github.com/Venkataramana2005/used_car_price_prediction)
 
-🤝 Let's Connect
+---
 
-I'm always interested in building useful AI/ML projects, learning from other engineers, and collaborating on practical engineering challenges.
-<div align="center"><a href="https://github.com/Venkataramana2005"> <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/> </a> <a href="YOUR_LINKEDIN_URL"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/> </a>
+### 3. Research Paper Explainer
 
-Dream · Learn · Build · Innovate ⚡
-</div>
+An AI-powered research assistant designed to analyze academic papers and extract structured insights.
 
+**Engineering Highlights**
+- Research paper parsing.
+- Section extraction and analysis.
+- Structured academic insights.
+- AI-powered paper explanation.
 
+**Tech:** Python · LLMs · Pydantic · Agent Workflows
+
+[View Repository](YOUR_RESEARCH_PROJECT_URL)
+
+---
+
+### 4. Machine Learning Engineering
+
+End-to-end ML experimentation and model development workflow.
+
+**Engineering Highlights**
+- Multiple model comparison.
+- Preprocessing pipelines.
+- Hyperparameter optimization.
+- Experiment tracking using MLflow.
+- Model evaluation and deployment preparation.
+
+**Tech:** Python · Scikit-Learn · MLflow · Docker
+
+[View Repository](YOUR_MLFLOW_PROJECT_URL)
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Venkataramana2005&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkataramana2005&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Venkataramana2005&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🎯 Current Focus
+
+- Advanced Machine Learning Engineering.
+- Agentic AI and Multi-Agent Systems.
+- Production-ready RAG architectures.
+- Model evaluation and optimization.
+- Backend architecture and scalable AI APIs.
+- MLOps and deployment workflows.
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in collaborating on meaningful AI/ML projects and engineering solutions.
+
+<p align="center">
+  <a href="https://github.com/Venkataramana2005">
+    GitHub
+  </a>
+  &nbsp; | &nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    LinkedIn
+  </a>
+</p>
+
+<p align="center">
+  <b>Dream. Learn. Build. Innovate. 🚀</b>
+</p>
