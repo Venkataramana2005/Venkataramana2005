@@ -1,200 +1,155 @@
-# Venkataramana | AI/ML Engineer
+<!-- Header Banner (Dynamic SVG Typing & Wave Effect) -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:dc2626&height=200&section=header&text=Chillale%20Venkataramana&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20/%20ML%20Engineer%20%7C%20Agentic%20Systems%20Architect%20%7C%20Python%20Backend%20Developer&descAlignY=60&descSize=16" width="100%" />
+</div>
 
-<p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Venkataramana AI ML Engineer Banner"/>
-</p>
-
-<h3 align="center">
-  Building Intelligent Systems. Solving Real-World Problems. 🚀
-</h3>
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=750&lines=Building+Multi-Agent+Workflows+%26+Hybrid+RAG+Pipelines;Architecting+Production+FastAPI+%26+Distributed+ML+Systems;B.Tech+CSE+(AIML)+%40+VIT-AP+%7C+NVIDIA+Certified" alt="Typing SVG" />
+  </a>
+</div>
 
 <p align="center">
   <a href="https://github.com/Venkataramana2005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Venkataramana2005-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm **Venkataramana**, an aspiring AI/ML Engineer passionate about building intelligent applications and scalable backend systems.
-
-I work at the intersection of Machine Learning, Generative AI, and Backend Engineering, focusing on transforming ideas into practical, production-oriented applications.
-
-- 🤖 Building intelligent applications using ML and LLMs.
-- 🧠 Exploring RAG architectures and Agentic AI systems.
-- ⚡ Developing scalable REST APIs using FastAPI.
-- 📊 Interested in model optimization, evaluation, and deployment.
-- 🔬 Exploring reliable and maintainable AI engineering practices.
-
-**Engineering Philosophy:** Build systems that are not just intelligent, but also reliable, scalable, and useful.
-
----
-
-## ⚡ Technical Arsenal
-
-### Programming & Data Science
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-
-### Machine Learning & AI
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-Model_Explainability-blue?style=for-the-badge)
-
-### Generative AI & Agentic Systems
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
-![RAGAS](https://img.shields.io/badge/RAGAS-E67E22?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-444444?style=for-the-badge)
-
-### Backend & Database Engineering
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-
-### MLOps & Engineering Tools
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 🚀 Featured Engineering Projects
-
-### 1. Hybrid RAG Document Assistant
-
-An intelligent document question-answering system with advanced retrieval and evaluation.
-
-**Engineering Highlights**
-- Dense retrieval + BM25 retrieval.
-- Reciprocal Rank Fusion.
-- Cross-Encoder Reranking.
-- RAGAS-based evaluation.
-- PDF, DOCX and text document processing.
-
-**Evaluation Result**
-
-`Faithfulness: 0.956`
-
-**Tech:** Python · LangChain · RAG · FAISS · BM25 · RAGAS · Streamlit
-
-[View Repository](YOUR_RAG_REPOSITORY_URL)
-
----
-
-### 2. Used Car Price Prediction API
-
-Machine learning-powered REST API for predicting used car prices.
-
-**Engineering Highlights**
-- Leakage-safe preprocessing pipelines.
-- Feature engineering.
-- Random Forest and XGBoost.
-- FastAPI prediction endpoint.
-- Model serialization and inference.
-
-**Model Performance**
-
-`R² Score: ~0.94`
-
-**Tech:** Python · Scikit-Learn · XGBoost · FastAPI
-
-[View Repository](https://github.com/Venkataramana2005/used_car_price_prediction)
-
----
-
-### 3. Research Paper Explainer
-
-An AI-powered research assistant designed to analyze academic papers and extract structured insights.
-
-**Engineering Highlights**
-- Research paper parsing.
-- Section extraction and analysis.
-- Structured academic insights.
-- AI-powered paper explanation.
-
-**Tech:** Python · LLMs · Pydantic · Agent Workflows
-
-[View Repository](YOUR_RESEARCH_PROJECT_URL)
-
----
-
-### 4. Machine Learning Engineering
-
-End-to-end ML experimentation and model development workflow.
-
-**Engineering Highlights**
-- Multiple model comparison.
-- Preprocessing pipelines.
-- Hyperparameter optimization.
-- Experiment tracking using MLflow.
-- Model evaluation and deployment preparation.
-
-**Tech:** Python · Scikit-Learn · MLflow · Docker
-
-[View Repository](YOUR_MLFLOW_PROJECT_URL)
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Venkataramana2005&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkataramana2005&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Venkataramana2005&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🎯 Current Focus
-
-- Advanced Machine Learning Engineering.
-- Agentic AI and Multi-Agent Systems.
-- Production-ready RAG architectures.
-- Model evaluation and optimization.
-- Backend architecture and scalable AI APIs.
-- MLOps and deployment workflows.
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in collaborating on meaningful AI/ML projects and engineering solutions.
-
-<p align="center">
-  <a href="https://github.com/Venkataramana2005">
-    GitHub
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  &nbsp; | &nbsp;
-  <a href="YOUR_LINKEDIN_URL">
-    LinkedIn
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Venkataramana2005&label=Profile%20Views&color=dc2626&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<p align="center">
-  <b>Dream. Learn. Build. Innovate. 🚀</b>
-</p>
+---
+
+### 👨‍💻 About Me
+
+- 🎓 **Education:** Pursuing **B.Tech in Computer Science & Engineering (AIML)** at **VIT-AP University** *(2023 – 2027)*
+- 🧠 **Core Focus:** Multi-Agent Orchestration, Hybrid Retrieval-Augmented Generation (RAG), Deep Learning, and Scalable Python Microservices
+- 🏆 **Certifications:**
+  - **NVIDIA DLI:** *Fundamentals of Deep Learning*
+  - **NVIDIA DLI:** *Building LLM Applications with Prompt Engineering*
+  - **IBM-VIT:** *Agentic AI Program*
+  - **IIRS-ISRO:** *Tropical Cyclone Monitoring & Forecasting*
+- ⚙️ **System Environment:** Local LLM inference via **Ollama**, distributed data processing with **Apache Spark**, and containerized deployments on **Windows / WSL / Kali Linux**
+
+---
+
+### 🛠️ Engineering Tracks & Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 Generative AI & Agentic Orchestration</h4>
+      <p>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangGraph-FF4B4B?style=flat-square&logo=graph&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangSmith-000000?style=flat-square&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pydantic_AI-E92063?style=flat-square&logo=pydantic&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+      </p>
+      <h4>🔍 Retrieval, Search & Evaluation</h4>
+      <p>
+        <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
+        <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/BM25-Hybrid_Search-1E293B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Cross--Encoders-MS--MARCO-334155?style=flat-square" />
+        <img src="https://img.shields.io/badge/SentenceTransformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+        <img src="https://img.shields.io/badge/RAGAS-Evaluation-10B981?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 Machine Learning, DL & Big Data</h4>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+        <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+        <img src="https://img.shields.io/badge/XGBoost-15803D?style=flat-square" />
+        <img src="https://img.shields.io/badge/LightGBM-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Apache_Spark_4.2-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      </p>
+      <h4>⚡ Backend, Databases & DevOps</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Git_%26_Git_LFS-F05032?style=flat-square&logo=git&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Engineering Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Venkataramana2005/localrag">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Venkataramana2005&repo=localrag&theme=tokyonight&hide_border=true" width="100%" />
+      </a>
+      <ul>
+        <li><b>Architecture:</b> Fully local PDF Retrieval-Augmented Generation pipeline powered by <code>Ollama</code> (<code>llama3.2:3b</code> & <code>nomic-embed-text</code>).</li>
+        <li><b>Hybrid Search & Reranking:</b> Combines dense vector search (<code>FAISS</code>) with sparse lexical retrieval (<code>BM25</code>) and cross-encoder reranking (<code>ms-marco-MiniLM-L-6-v2</code>).</li>
+        <li><b>Validation:</b> Benchmarked faithfulness and answer relevancy using <code>RAGAS</code>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Venkataramana2005/used_car_price_prediction">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Venkataramana2005&repo=used_car_price_prediction&theme=tokyonight&hide_border=true" width="100%" />
+      </a>
+      <ul>
+        <li><b>Modeling:</b> End-to-end regression pipeline trained on CarDekho data using <code>XGBoost</code> and <code>Random Forest</code>, achieving <b>94% R²</b>.</li>
+        <li><b>Full-Stack Serving:</b> Production REST API built with <code>FastAPI</code> (<code>/predict</code> and <code>/compare</code> endpoints) paired with a responsive HTML/CSS frontend.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ Multi-Agent Sandbox & Guardrail Systems</h4>
+      <ul>
+        <li><b>Agentic Workflows:</b> Built stateful multi-agent systems using <code>LangGraph</code>, <code>OpenAI Agents SDK</code>, and <code>Pydantic AI</code> with isolated execution sandboxes (Docker & Cloud) and <code>Playwright</code> automation.</li>
+        <li><b>AI Safety:</b> Engineered input guardrails, prompt injection defenses, and automated unit testing via <code>TestModel</code>/<code>FunctionModel</code>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🩺 Medical Imaging & Semantic Search Engines</h4>
+      <ul>
+        <li><b>Computer Vision:</b> Built a Kidney CT image classifier and a Chest X-Ray Pneumonia detector combining autoencoder denoising with CNNs.</li>
+        <li><b>Semantic Caching:</b> Designed a 20 Newsgroups semantic search & fuzzy clustering API using <code>Gaussian Mixture Models</code>, <code>FAISS</code>, and <code>FastAPI</code>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Venkataramana2005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venkataramana2005&theme=tokyonight&hide_border=true" height="175" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Venkataramana2005&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,50:1e293b,100:0f172a&height=120&section=footer" width="100%" />
+</div>
