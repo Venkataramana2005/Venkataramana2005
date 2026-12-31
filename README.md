@@ -1,66 +1,48 @@
-<!-- 1. Custom Cover Banner -->
-<div align="center">
-  <img src="./banner.png" alt="Chillale Venkataramana Banner" width="100%" />
-</div>
+<h1 align="center">Hi 👋, I'm Chillale Venkataramana</h1>
+<h3 align="center">Final Year Computer Science and Engineering Student</h3>
 
-<br />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=venkataramana2005&label=Profile%20views&color=0e75b6&style=flat" alt="venkataramana2005" />
+</p>
 
-<!-- 2. Flat-Square Social Badges -->
-<p align="center">
-  <a href="https://github.com/Venkataramana2005">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=venkataramana2005" alt="venkataramana2005" />
   </a>
 </p>
 
-<!-- 3. Centered Greeting & Short Bio -->
-<div align="center">
-  <h1>Hi there 👋, <code>&lt; devs /&gt;</code></h1>
-  <p>
-    My name is <b>Chillale Venkataramana</b>. A passionate AI/ML & Agentic Systems Engineer from India pursuing B.Tech CSE (AIML) at VIT-AP University. My main areas of interest are multi-agent orchestration, hybrid RAG pipelines, deep learning, and scalable FastAPI backends.
-  </p>
-</div>
+- 🌱 I’m currently learning **Agents, Multi-Agent Systems, MLOps**
 
-<br />
+- 👨‍💻 All of my projects are available at [https://github.com/Venkataramana2005](https://github.com/Venkataramana2005)
 
-<!-- 4. Square App-Icon Tech Stack Grid (All Tracks) -->
-<div align="center">
-  <h2>Tech Stack</h2>
-  <p>
-    <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,langchain,docker,postgres,mysql,sqlite,git,github,linux,vscode,bash&perline=8" />
-    </a>
-  </p>
-  <p>
-    <sub>
-      <b>Agentic & RAG Track:</b> LangGraph • OpenAI Agents SDK • Pydantic AI • MCP • Ollama • FAISS • ChromaDB • BM25 • RAGAS<br/>
-      <b>Data & ML Track:</b> XGBoost • LightGBM • Apache Spark 4.2 • Pandas • NumPy • Playwright • Streamlit
-    </sub>
-  </p>
-</div>
+- 📫 How to reach me **venkataramanac2005@gmail.com**
 
-<br />
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://instagram.com/chillalevenkataramana" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="chillalevenkataramana" height="30" width="40" />
+  </a>
+</p>
 
-<!-- 5. Side-by-Side Statistics & Top Languages -->
-<div align="center">
-  <h2>Statistics</h2>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=Venkataramana2005&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=3fb950" height="170" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkataramana2005&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" height="170" />
-  </p>
-</div>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
+  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
+  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
+  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
+  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/></a>
+  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
+</p>
 
-<br />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=venkataramana2005&show_icons=true&locale=en&layout=compact" alt="venkataramana2005" />
+  <img src="https://github-readme-stats.vercel.app/api?username=venkataramana2005&show_icons=true&locale=en" alt="venkataramana2005" />
+</p>
 
-<!-- 6. Footer -->
-<div align="center">
-  <h3>With ❤️ from India</h3>
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=venkataramana2005&" alt="venkataramana2005" />
+</p>
