@@ -1,32 +1,49 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="Venkat: Python developer · AI, ML and backend, Amaravati, India" src="profile/cards/header-light.svg" width="100%"></picture>
-</p>
+# Chillale Venkataramana
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="Recent commits" src="profile/cards/about-light.svg" width="100%"></picture>
-</p>
+**B.Tech Computer Science and Engineering** student at VIT-AP (Amaravati) · Batch 2023–2027
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Stack: python, fastapi, sqlalchemy, pandas, numpy, scikitlearn, matplotlib, streamlit, langchain, docker, git, jupyter, pytest, linux, openai, pydantic" src="profile/cards/stack-light.svg" width="100%"></picture>
-</p>
+I build Python applications across backend APIs, machine learning, and LLM-based systems. My current focus is multi-agent AI applications and retrieval-augmented generation (RAG).
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats" src="profile/cards/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Languages" src="profile/cards/languages-light.svg" width="49%"></picture>
-</p>
+---
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contributions and streaks" src="profile/cards/streak-light.svg" width="100%"></picture>
-</p>
+## Skills
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, SQL |
+| Backend & APIs | FastAPI, REST API design, SQLAlchemy |
+| AI & LLM applications | OpenAI Agents SDK, LangChain, LangGraph, LiteLLM, Gemini and Groq APIs, RAG, Pydantic |
+| Machine learning & data | scikit-learn, pandas, NumPy, Matplotlib |
+| Apps & dashboards | Streamlit |
+| Document processing | PyMuPDF |
+| Tooling | Git, Docker, pytest, Jupyter, Linux |
 
-<p align="center"><a href="https://github.com/Venkataramana2005/research_paper_explainer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project0-dark.svg"><img alt="Project research_paper_explainer: Multi-agent app that explains research paper PDFs. Gemini and Groq, Streamlit, Docker." src="profile/cards/project0-light.svg" width="49%"></picture></a> <a href="https://github.com/Venkataramana2005/telecom-churn-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img alt="Project telecom-churn-dashboard: TODO: one sentence about this project (edit config.json)." src="profile/cards/project1-light.svg" width="49%"></picture></a></p>
-<p align="center"><a href="https://github.com/Venkataramana2005/car_price_prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img alt="Project car_price_prediction: TODO: one sentence about this project (edit config.json)." src="profile/cards/project2-light.svg" width="49%"></picture></a> <a href="https://github.com/Venkataramana2005/react-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img alt="Project react-agent: TODO: one sentence about this project (edit config.json)." src="profile/cards/project3-light.svg" width="49%"></picture></a></p>
+## Featured projects
 
-<p align="center"><a href="https://github.com/Venkataramana2005"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img alt="github link" src="profile/cards/link-github-light.svg" width="23%"></picture></a></p>
+**[Research Paper Explainer](https://github.com/Venkataramana2005/research_paper_explainer)**
+A Streamlit app in which specialised LLM agents analyse a research paper PDF and answer questions about it. It supports Gemini and Groq models, per-session data isolation, a key-check tool, and Docker. Built with the OpenAI Agents SDK, LiteLLM, PyMuPDF and pytest.
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main. Everything up-to-date." src="profile/cards/footer-light.svg" width="100%"></picture>
-</p>
+**[Telecom Churn Dashboard](https://github.com/Venkataramana2005/telecom-churn-dashboard)**
+A dashboard for analysing telecom customer churn.
+
+**[Car Price Prediction](https://github.com/Venkataramana2005/car_price_prediction)**
+Machine learning models that predict car prices.
+
+**[Used Car Price Prediction](https://github.com/Venkataramana2005/used_car_price_prediction)**
+Machine learning models that predict used car prices.
+
+**[Hybrid RAG](https://github.com/Venkataramana2005/rag)**
+A retrieval-augmented generation app that combines keyword and vector search with reranking.
+
+**[React Agent](https://github.com/Venkataramana2005/react-agent)**
+An agent that reasons and acts in steps.
+
+## Currently
+
+- Building multi-agent LLM applications with guardrails, tool use, and per-request model configuration
+- Improving model deployment and containerisation with Docker
+- Strengthening SQL and database skills alongside backend development
+
+## Contact
+
+[![GitHub](https://img.shields.io/badge/GitHub-Venkataramana2005-181717?style=flat-square&logo=github)](https://github.com/Venkataramana2005)
